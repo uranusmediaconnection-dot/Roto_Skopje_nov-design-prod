@@ -1,0 +1,8 @@
+{
+  "name": "Roto Skopje",
+  "description": "Mobile LED Billboard Truck Advertising in Skopje",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
